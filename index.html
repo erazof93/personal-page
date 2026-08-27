@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio de Brayan Erazo Funes - Desarrollador de Software & Ex-atleta de selección nacional">
+    <title>[root@brayan_erazo ~]$ ./portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scanlines"></div>
+    <div class="crt-overlay"></div>
+
+    <nav class="terminal-nav">
+        <div class="nav-prompt">root@brayan_erazo:~$</div>
+        <ul class="nav-commands">
+            <li><a href="#about">Biografia</a></li>
+            <li><a href="#skills">skills</a></li>
+            <li><a href="#history">Historial</a></li>
+            <li><a href="#contact">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero-section">
+        <div class="glitch-container">
+            <h1 class="glitch-title" data-text="BRAYAN_ERAZO">BRAYAN_ERAZO</h1>
+        </div>
+        <div class="hero-subtitle">
+            <span class="typewriter" data-text="Desarrollador de Software | Ex-atleta de Selección Nacional"></span>
+        </div>
+        <div class="hero-prompt">
+            <span class="prompt-symbol">></span> <span class="cursor">_</span>
+        </div>
+        <div class="decoding-animation">
+            <span class="decoding-text"></span>
+        </div>
+    </header>
+
+    <main>
+        <section id="about" class="terminal-section">
+            <div class="section-header">
+                <span class="prompt">root@brayan_erazo:~$</span>
+                <h2 class="section-title">biografia</h2>
+            </div>
+            <div class="section-content">
+                <div class="profile-card">
+                    <div class="avatar-frame">
+                        <div class="avatar-glitch">
+                            <span class="avatar-icon">⚡</span>
+                        </div>
+                    </div>
+                    <div class="profile-info">
+                        <p class="typing-effect">
+                            Soy <span class="highlight">Brayan Erazo Funes</span>, Desarrollador de Software, egresado de informatica en Cibertec (Décimo Superior) y estudiante de ing de software UPC.
+                        </p>
+                        <p class="typing-effect delay-1">
+                            Extra: <span class="highlight">Ex-atleta de selección nacional</span> y <span class="highlight">Campeón Nacional de Atletismo</span> (2014-2016) y medallista en campeonatos internacionales.
+                        </p>
+                        <p class="typing-effect delay-2">
+                            La disciplina que aprendí en el atletismo la aplico al desarrollo de software: <span class="highlight"> perseverancia, estrategia y ganas de superación</span>.
+                        </p>
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <span class="stat-value">2014-2016</span>
+                                <span class="stat-label">Campeón Nacional</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-value">10° superior</span>
+                                <span class="stat-label">Egresado Cibertec</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-value">3+</span>
+                                <span class="stat-label">Años Exp.</span>
+                            </div>
+                            <div class="stat-box">
+                                <span class="stat-value">ing. de sistemas</span>
+                                <span class="stat-label">estudiante UPC</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="terminal-section">
+            <div class="section-header">
+                <span class="prompt">root@brayan_erazo:~$</span>
+                <h2 class="section-title">skills --list</h2>
+            </div>
+            <div class="section-content">
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3 class="category-title">// LENGUAJES</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">C#</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Dart</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="category-title">// FRAMEWORKS</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">React</span>
+                            <span class="skill-tag">Flutter</span>
+                            <span class="skill-tag">Angular</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="category-title">// BASES DE DATOS</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">SQL Server</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">MongoDB</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3 class="category-title">// HERRAMIENTAS</h3>
+                        <div class="skill-items">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Node.js</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="progress-bars">
+                     <div class="progress-item">
+                        <span class="progress-label">NodeJs / React</span>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 70%"></div></div>
+                    </div>
+                    <div class="progress-item">
+                        <span class="progress-label">.net core / Angular</span>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div>
+                    </div>
+                    <div class="progress-item">
+                        <span class="progress-label">SQL Server</span>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 80%"></div></div>
+                    </div>
+                    <div class="progress-item">
+                        <span class="progress-label">Flutter (Aprendiendo)</span>
+                        <div class="progress-bar"><div class="progress-fill" style="width: 50%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="history" class="terminal-section">
+            <div class="section-header">
+                <span class="prompt">root@brayan_erazo:~$</span>
+                <h2 class="section-title">history --timeline</h2>
+            </div>
+            <div class="section-content">
+                <div class="timeline">
+                    <div class="timeline-item athletic">
+                        <div class="timeline-marker">🏅</div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2014 - 2016</span>
+                            <h3 class="timeline-title">Campeón Nacional de Atletismo</h3>
+                            <p class="timeline-desc">Selección Nacional - Medallas de Oro en competencias nacionales</p>
+                            <p class="timeline-desc">Campeonato sudamericano - Medallista de bronce</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item education">
+                        <div class="timeline-marker">🍗</div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2017 - 2021</span>
+                            <h3 class="timeline-title">Administrador</h3>
+                            <p class="timeline-desc">Restaurante Polleria pollos a la brasa</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item current">
+                        <div class="timeline-marker">⚡</div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2023 - 2026</span>
+                            <h3 class="timeline-title">Décimo Superior - Cibertec</h3>
+                            <p class="timeline-desc">Egresado en la carrera de informática</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item work">
+                        <div class="timeline-marker">💻</div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">Actual</span>
+                            <h3 class="timeline-title">Desarrollador de Software</h3>
+                            <p class="timeline-desc">Estudiante en la carrera de ingeniería de software</p>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="terminal-section">
+            <div class="section-header">
+                <span class="prompt">root@brayan_erazo:~$</span>
+                <h2 class="section-title">contact --connect</h2>
+            </div>
+            <div class="section-content">
+                <div class="contact-prompt">
+                    <p>Ejecuta los siguientes comandos para conectar:</p>
+                </div>
+                <div class="contact-options">
+                    <a href="mailto:brayan.erazof@gmail.com" class="contact-btn glitch-btn">
+                        <span class="btn-icon">📧</span>
+                        <span class="btn-text">./send_email</span>
+                    </a>
+                    <a href="https://github.com/erazof93" target="_blank" class="contact-btn glitch-btn">
+                        <span class="btn-icon">🐙</span>
+                        <span class="btn-text">@github</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/brayan-erazo-693011367/" target="_blank" class="contact-btn glitch-btn">
+                        <span class="btn-icon">💼</span>
+                        <span class="btn-text">/linkedin</span>
+                    </a>
+                    <a href="https://wa.me/51983408143" class="contact-btn glitch-btn">
+                        <span class="btn-icon">📱</span>
+                        <span class="btn-text">+51 983 408 143</span>
+                    </a>
+                </div>
+                <div class="terminal-form">
+                    <div class="form-header">
+                        <span class="form-prompt">> Ingresa tu mensaje:</span>
+                    </div>
+                    <form class="message-form" id="contactForm">
+                        <div class="input-line">
+                            <span class="input-prompt">from:</span>
+                            <input type="email" placeholder="tu@email.com" required>
+                        </div>
+                        <div class="input-line">
+                            <span class="input-prompt">subject:</span>
+                            <input type="text" placeholder="Asunto" required>
+                        </div>
+                        <div class="input-line message-input">
+                            <span class="input-prompt">message:</span>
+                            <textarea placeholder="Escribe tu mensaje..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn glitch-btn">
+                            <span class="btn-text">[ ENVIAR ]</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="terminal-footer">
+        <div class="footer-content">
+            <span class="footer-prompt">root@brayan_erazo:~$</span>
+            <span class="footer-text">echo "Gracias por visitar mi portfolio" && exit 0</span>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 Brayan Erazo Funes</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
